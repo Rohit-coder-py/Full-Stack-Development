@@ -1,16 +1,16 @@
 <div align="center">
 
-# 🌐 Full Stack Development Journey
+# 🌐 Full-Stack Web Developer Roadmap
 
-<p><i>A living, evolving record of my journey from beginner to full-stack developer — learning the fundamentals, building real-world applications, and documenting every step along the way.</i></p>
+<p><i>A living, evolving record of my journey from beginner to full-stack developer — learning the fundamentals, building real applications, and preparing for industry work.</i></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00A8E8&center=true&vCenter=true&width=700&lines=Learning+Full+Stack+Development...;HTML+%E2%86%92+CSS+%E2%86%92+JavaScript+%E2%86%92+React;Frontend+%2B+Backend+%2B+Database;Learn+%E2%86%92+Build+%E2%86%92+Improve+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00A5B8&center=true&vCenter=true&width=700&lines=Learning+Full-Stack+Development...;Frontend+%E2%86%92+Backend+%E2%86%92+Industry+Skills;Build+%E2%86%92+Deploy+%E2%86%92+Improve;From+Beginner+to+Full-Stack+Developer" alt="Typing SVG" />
 
 <br>
 
 <img src="https://img.shields.io/badge/Status-Actively%20Growing-brightgreen?style=for-the-badge" alt="Status" />
-<img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-00A8E8?style=for-the-badge" alt="Focus" />
-<img src="https://img.shields.io/badge/Path-MERN%20Stack-orange?style=for-the-badge" alt="Learning path" />
+<img src="https://img.shields.io/badge/Focus-Full--Stack%20Web%20Development-00A5B8?style=for-the-badge" alt="Focus" />
+<img src="https://img.shields.io/badge/Roadmap-5%20Phases-orange?style=for-the-badge" alt="Roadmap phases" />
 <img src="https://img.shields.io/github/last-commit/Rohit-coder-py/Full-Stack-Development?style=for-the-badge&color=blueviolet" alt="Last commit" />
 
 <br><br>
@@ -23,7 +23,8 @@
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
 <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 
 </div>
 
@@ -31,19 +32,24 @@
 
 ## 📌 About This Repository
 
-This repository is my **public learning log** as I work towards becoming a **Full Stack Developer**. It brings together my notes, code examples, exercises, experiments, and projects in one place.
+This repository is my **public learning log** as I work towards becoming a **Full-Stack Web Developer**. It contains my notes, code examples, daily practice, experiments, and projects as I progress through a structured roadmap.
 
-It is **not a finished course or a collection of copied tutorials**. It is an evolving record of what I learn, practise, build, break, debug, and improve. As I move through the roadmap, this repository will grow with me.
+This is not just a checklist of technologies. I want to understand how the web works, build applications from scratch, learn how production software is developed, and document the process honestly.
 
-> 🔭 **Learning path:** Complete beginner → Web fundamentals → Frontend development → Backend development → Databases → Full-stack applications → Deployment.
+> 🔭 **My learning path:** Foundations & Frontend → Backend & Databases → Essential Industry Skills → Deployment & Scaling → Portfolio, Interviews & Internship.
 
-The primary learning path is the **MERN stack**: MongoDB, Express.js, React, and Node.js. I will first build a strong foundation in HTML, CSS, and JavaScript before moving into frameworks and backend development.
+The roadmap is organised into **five phases**. Each phase includes:
+- **Roadmap:** Topics and technologies to study.
+- **Practice:** Small, repeatable exercises to strengthen concepts.
+- **Projects:** Applications that turn learning into practical experience.
+- **Beyond Coding:** GitHub, LinkedIn, communication, networking, hackathons, and career preparation.
+- **Advice:** Important habits and guidance for that stage.
 
 <br>
 
 ## 🗂️ Repository Structure
 
-The folder structure will evolve as new topics and projects are added. The planned organisation is:
+The repository will grow as I complete each topic. This is the planned structure; folders will be added when I begin working on them.
 
 ```text
 Full-Stack-Development/
@@ -52,288 +58,325 @@ Full-Stack-Development/
 │   ├── Roadmap.md
 │   └── Useful-Links.md
 │
-├── 01_Web-Fundamentals/
-│   ├── How-the-Web-Works/
-│   ├── Internet-and-HTTP/
-│   └── Developer-Tools/
-│
-├── 02_HTML/
-│   ├── Notes/
-│   ├── Examples/
-│   └── Practice/
-│
-├── 03_CSS/
-│   ├── Notes/
-│   ├── Examples/
-│   ├── Flexbox/
-│   ├── Grid/
-│   └── Responsive-Design/
-│
-├── 04_JavaScript/
-│   ├── Notes/
-│   ├── Fundamentals/
+├── 01_Foundations-and-Frontend/
+│   ├── Computer-and-Internet-Fundamentals/
+│   ├── HTML/
+│   ├── CSS/
+│   ├── Responsive-Design/
+│   ├── JavaScript/
 │   ├── DOM-and-Events/
 │   ├── Async-JavaScript/
+│   ├── APIs/
+│   ├── Git-and-GitHub/
+│   ├── NPM-and-Tooling/
+│   ├── TypeScript/
+│   ├── React/
+│   ├── Practice/
 │   └── Projects/
 │
-├── 05_Advanced-JavaScript-and-TypeScript/
-│
-├── 06_React/
-│   ├── Notes/
-│   ├── Components-and-Props/
-│   ├── State-and-Hooks/
-│   ├── Routing/
+├── 02_Backend-and-Databases/
+│   ├── Backend-Fundamentals/
+│   ├── REST-APIs/
+│   ├── SQL/
+│   ├── MongoDB/
+│   ├── Practice/
 │   └── Projects/
 │
-├── 07_Frontend-Projects/
+├── 03_Essential-Industry-Skills/
+│   ├── Authentication-and-Security/
+│   ├── File-Uploads/
+│   ├── Payments/
+│   ├── Testing/
+│   ├── Performance/
+│   ├── Accessibility/
+│   └── Projects/
 │
-├── 08_Node-and-Express/
-│   ├── Notes/
-│   ├── Node-Fundamentals/
-│   ├── Express-and-Routing/
-│   └── REST-APIs/
+├── 04_Deployment-and-Scaling/
+│   ├── Deployment/
+│   ├── Docker/
+│   ├── CI-CD/
+│   ├── Caching/
+│   ├── Queues/
+│   ├── System-Design/
+│   ├── AI-Integration/
+│   └── Projects/
 │
-├── 09_Databases-and-MongoDB/
+├── 05_Portfolio-Interviews-and-Internship/
+│   ├── Portfolio/
+│   ├── Resume-and-LinkedIn/
+│   ├── Interview-Preparation/
+│   ├── DSA-Practice/
+│   └── Applications-and-Networking/
 │
-├── 10_Authentication-and-Security/
-│
-├── 11_Full-Stack-Projects/
-│
-├── 12_Deployment-and-Production/
-│
+├── 06_Notes/
+├── 07_Resources/
 └── README.md
 ```
 
 <br>
 
-## 🧭 Full Stack Development Roadmap
+## 🧭 My Full-Stack Roadmap
 
-The roadmap is arranged in learning order. Each stage will include notes, practical code, exercises, and projects wherever relevant.
+The roadmap below follows the five phases in my learning plan. The timeline is flexible and depends on the pace I choose.
 
-| Stage | Focus Area | What I'll Learn |
-|:---:|---|---|
-| 00 | Web Fundamentals | How the internet works, client-server model, HTTP/HTTPS, DNS, browsers and developer tools |
-| 01 | HTML5 | Document structure, semantic HTML, forms, tables, accessibility and SEO basics |
-| 02 | CSS3 | Selectors, box model, positioning, Flexbox, Grid, animations and responsive design |
-| 03 | JavaScript | Variables, data types, functions, arrays, objects, DOM, events and browser APIs |
-| 04 | Modern JavaScript | ES6+, modules, promises, async/await, fetch, error handling and clean code |
-| 05 | TypeScript | Types, interfaces, generics, type narrowing and safer application development |
-| 06 | React | Components, props, state, hooks, forms, routing, context and reusable UI |
-| 07 | Frontend Development | Responsive layouts, API integration, form validation, accessibility and UI organisation |
-| 08 | Node.js | Runtime fundamentals, modules, npm, file system, environment variables and asynchronous programming |
-| 09 | Express.js | Routing, middleware, controllers, REST APIs, validation and error handling |
-| 10 | MongoDB | Documents, collections, CRUD, queries, indexes, aggregation and data modelling |
-| 11 | Full-stack Integration | Connecting React, Express and MongoDB; API communication and complete application flows |
-| 12 | Authentication & Security | Password hashing, sessions, JWT, authorisation, CORS, rate limiting and secure configuration |
-| 13 | Testing & Quality | Unit testing, API testing, debugging, linting and maintainable code |
-| 14 | Deployment & Production | Git workflows, hosting, environment configuration, logging and production readiness |
+### Phase 1 — Foundations & Frontend
 
-<br>
+<badge color="info">Phase 1</badge> **Goal:** Learn to build and style everything a user sees and touches.
 
-## 📚 Topics I'll Cover
+| Topic | Planned Time | What I'll Learn |
+|---|:---:|---|
+| Computer & Internet Fundamentals | ½ week | How computers, the internet and websites work |
+| HTML | 1 week | Page structure, elements, forms and semantic markup |
+| CSS | 2 weeks | Styling, selectors, layouts, box model and visual design |
+| Responsive Design | 1 week | Building layouts for phones, tablets and desktops |
+| JavaScript | 3 weeks | Programming fundamentals, functions, arrays, objects and logic |
+| DOM & Events | 1½ weeks | Selecting, updating and interacting with webpage elements |
+| Async JavaScript | 1 week | Promises, async/await and non-blocking operations |
+| APIs | 1 week | Fetching and displaying data from external services |
+| Git & GitHub | 1 week | Version control, commits, branches and repositories |
+| NPM & Tooling | ½ week | Packages, dependencies and developer tooling |
+| TypeScript | 1 week | Static types and safer JavaScript development |
+| React | 2½ weeks | Components, state, props and building frontend applications |
 
-<details>
-<summary><b>🌍 Web Fundamentals</b></summary>
+**Practice alongside this phase**
+- Rebuild one section of a real website every week using HTML and CSS.
+- Solve three small JavaScript problems a day for a month.
+- Build DOM mini-projects such as a counter, tabs, modal and dark-mode toggle.
+- Fetch data from one free public API each week and display it on a page.
+- Commit to GitHub on every day I code.
 
-- How the internet and websites work
-- Client-server architecture
-- DNS, domains, hosting and browsers
-- HTTP methods, status codes and headers
-- Request-response lifecycle
-- Frontend vs backend
-- Browser DevTools and terminal basics
+**Projects**
+| Project | What I'll Build |
+|---|---|
+| Personal Portfolio v1 | Responsive HTML/CSS portfolio with About, Projects and Contact sections |
+| Weather & To-Do Dashboard | Add, edit and delete tasks, display live weather, and save tasks in localStorage |
+| Movie Search App | React + TypeScript app with search, filters and a favourites list using a movie API |
 
-</details>
-
-<details>
-<summary><b>🧱 HTML5</b></summary>
-
-- HTML document structure and elements
-- Headings, paragraphs, links and images
-- Lists, tables and forms
-- Semantic HTML
-- Audio, video and embedded content
-- Accessibility fundamentals
-- SEO-friendly document structure
-
-</details>
+**Beyond coding**
+- Create a GitHub profile README and publish projects with proper READMEs and screenshots.
+- Set up LinkedIn with a clear headline and learning focus.
+- Write one short post each week about something I learned.
+- Practise explaining a technical concept out loud in simple English for five minutes.
 
 <details>
-<summary><b>🎨 CSS3</b></summary>
+<summary><b>Phase 1 advice</b></summary>
 
-- Selectors, specificity and inheritance
-- Colours, units, typography and backgrounds
-- Box model, margin, padding and borders
-- Display, positioning and z-index
-- Flexbox and CSS Grid
-- Pseudo-classes and pseudo-elements
-- Transitions, transforms and animations
-- Media queries and responsive design
-
-</details>
-
-<details>
-<summary><b>⚡ JavaScript</b></summary>
-
-- Variables, data types and operators
-- Conditions, loops and functions
-- Arrays, objects and common methods
-- Scope, hoisting and closures
-- DOM selection and manipulation
-- Events and event handling
-- ES6+ features and modules
-- Promises, async/await and fetch
-- Error handling and debugging
-- Local storage and session storage
-
-</details>
-
-<details>
-<summary><b>🟦 TypeScript</b></summary>
-
-- Basic and advanced types
-- Type inference and annotations
-- Interfaces and type aliases
-- Union and intersection types
-- Functions and generics
-- Narrowing and utility types
-- TypeScript with React and Node.js
-
-</details>
-
-<details>
-<summary><b>⚛️ React</b></summary>
-
-- JSX and component fundamentals
-- Props, state and event handling
-- Conditional rendering and lists
-- Forms and controlled components
-- useState, useEffect and other hooks
-- Context API and state organisation
-- React Router
-- API integration
-- Reusable components and project structure
-
-</details>
-
-<details>
-<summary><b>🟢 Node.js & Express.js</b></summary>
-
-- Node.js runtime and event loop
-- Modules, npm and package management
-- File system and environment variables
-- Creating an Express server
-- Routes, controllers and middleware
-- REST API design
-- Request validation and error handling
-- Connecting backend services to a database
-
-</details>
-
-<details>
-<summary><b>🍃 MongoDB & Databases</b></summary>
-
-- Database and NoSQL fundamentals
-- Documents and collections
-- CRUD operations
-- Query operators and projections
-- Data modelling and relationships
-- Indexes and aggregation basics
-- MongoDB with Node.js
-- Mongoose schemas and models
-
-</details>
-
-<details>
-<summary><b>🔐 Authentication, Security & Deployment</b></summary>
-
-- Authentication vs authorisation
-- Password hashing
-- Sessions and JSON Web Tokens
-- Protected routes and role-based access
-- Input validation and secure API practices
-- CORS and rate limiting
-- Environment variables and secrets
-- Git, GitHub and deployment workflows
-- Hosting frontend, backend and database services
+- Don't try to finish the roadmap. Code every topic and build something small after learning it.
+- Learn in order: HTML and CSS, JavaScript properly, then TypeScript and React.
+- Pick one course or playlist per topic and finish it before starting another.
+- Type the code yourself. Avoid relying on copy-paste.
 
 </details>
 
 <br>
 
-## 🏗️ Projects I'll Build
+### Phase 2 — Backend & Databases
 
-I will use projects to turn concepts into practical skills. The list below is a planned progression, not a claim that every project is already completed.
+<badge color="success">Phase 2</badge> **Goal:** Understand what happens behind the screen: servers, APIs and where data lives.
 
-### 🌱 Beginner Projects
+| Topic | Planned Time | What I'll Learn |
+|---|:---:|---|
+| Backend | 3 weeks | Server-side development and backend fundamentals |
+| REST APIs | 2 weeks | Designing endpoints and making services available to clients |
+| SQL | 2 weeks | Relational databases, tables, queries and relationships |
+| MongoDB | 1 week | NoSQL databases, documents, collections and queries |
 
-| Project | Concepts Practised |
+**Practice alongside this phase**
+- Build endpoints with create, read, update and delete operations.
+- Solve 30 SQL problems covering SELECT, WHERE, JOIN and GROUP BY.
+- Validate inputs and return suitable HTTP status codes.
+- Rebuild the same small API once with SQL and once with MongoDB.
+
+**Projects**
+| Project | What I'll Build |
 |---|---|
-| Personal Portfolio Website | HTML, CSS, responsive design |
-| Landing Page | Layout, typography, Flexbox and Grid |
-| Calculator | JavaScript functions and DOM events |
-| To-Do List | CRUD in the browser and local storage |
-| Quiz Application | Arrays, objects, conditions and events |
-| Weather Application | Fetch API, asynchronous JavaScript and API data |
+| Notes API | REST API with CRUD operations and a simple React frontend |
+| Library Records System | Relational database design with tables, joins and a small admin UI |
+| Expense Tracker (Full-Stack) | React frontend, Express backend and database — my first complete full-stack application |
 
-### 🚀 Intermediate Projects
+**Beyond coding**
+- Write an API README or Postman collection for each backend project.
+- Read other developers' GitHub code and observe how they organise projects.
+- Join a developer community and try to answer one question each week.
+- Start DSA lightly: 30 minutes, three days a week, beginning with arrays and strings.
 
-| Project | Concepts Practised |
-|---|---|
-| Expense Tracker | State, forms, data handling and charts |
-| Movie Search Application | API integration, search and filtering |
-| React Task Manager | Components, hooks and reusable UI |
-| Authentication UI | Forms, validation and protected pages |
-| Blog Frontend | React Router, reusable layouts and API integration |
-| Admin Dashboard | Tables, filters, charts and responsive UI |
+<details>
+<summary><b>Phase 2 advice</b></summary>
 
-### 🧩 Full-stack Projects
+- Understand the request-response cycle before focusing on a framework.
+- Build a backend that can serve different clients, not just one website.
+- Design database tables and relationships on paper before writing SQL.
+- Use SQL and MongoDB in separate small projects to understand the difference.
 
-| Project | Concepts Practised |
-|---|---|
-| Full-stack Blog Platform | React, Node.js, Express and MongoDB |
-| Authentication System | Registration, login, JWT and authorisation |
-| E-commerce Application | Products, cart, orders and admin workflows |
-| Appointment Booking System | Availability, booking flows and database design |
-| Business Website with Admin Panel | CMS-style management and real client requirements |
-| Full-stack Management Dashboard | REST APIs, database operations, roles and deployment |
+</details>
 
 <br>
 
-## 🧠 My Learning Method
+### Phase 3 — Essential Industry Skills
 
-I want to understand how things work instead of only memorising syntax. For each topic, I will follow this cycle:
+<badge color="warning">Phase 3</badge> **Goal:** Learn the skills that separate a demo project from a real product.
 
-1. **Learn** — Understand the concept and why it is used.
-2. **Practise** — Write small examples and solve exercises.
-3. **Build** — Apply the concept in a practical project.
-4. **Debug** — Understand errors and learn how to fix them.
-5. **Document** — Write concise notes and save useful examples.
-6. **Review** — Revisit the topic and explain it in my own words.
+| Topic | Planned Time | What I'll Learn |
+|---|:---:|---|
+| Authentication & Security | 2 weeks | Login, registration, logout, authentication and authorisation |
+| File Uploads | ½ week | Allowing users to upload files |
+| Payments | 1 week | Integrating payments safely using test mode |
+| Testing | 1 week | Testing applications and APIs before release |
+| Performance | 1 week | Finding and fixing slow application behaviour |
+| Accessibility | ½ week | Making applications usable by people with different needs |
 
-> My goal is not to rush through technologies. I want to build strong fundamentals and become comfortable creating complete applications independently.
+**Practice alongside this phase**
+- Add login, registration, logout and protected routes to the Expense Tracker.
+- Write ten tests for one of my APIs.
+- Run Lighthouse on my portfolio and work towards strong performance and accessibility scores.
+- Test a website using only a keyboard and on a phone with a slow internet connection.
+
+**Projects**
+| Project | What I'll Build |
+|---|---|
+| E-commerce Lite | Products, cart, login, image upload and a payment integration in test mode |
+| Audit & Fix | Test, speed-test and accessibility-audit one of my projects; publish a before-and-after write-up |
+
+**Beyond coding**
+- Join a hackathon and build something with a team in 24–48 hours.
+- Message five people a week on LinkedIn: seniors, alumni and other students.
+- Make a first open-source contribution; a documentation fix counts.
+- Share one thing I fixed or learned every week.
+
+<details>
+<summary><b>Phase 3 advice</b></summary>
+
+- Do not skip security, testing, performance or accessibility.
+- Never store passwords in plain text; learn password hashing.
+- Treat reliability and usability as part of the product, not optional polish.
+- Think of every user as a person relying on the application.
+
+</details>
+
+<br>
+
+### Phase 4 — Deployment & Scaling
+
+<badge color="discovery">Phase 4</badge> **Goal:** Ship applications, keep them running, and understand how larger systems stay available.
+
+| Topic | Planned Time | What I'll Learn |
+|---|:---:|---|
+| Deployment | 1 week | Taking a website or application live |
+| Docker | 1 week | Packaging applications so they run consistently |
+| CI/CD Pipelines | 1 week | Automating checks and deployments when code changes |
+| Caching | ½ week | Storing frequently used data to improve response time |
+| Queues | ½ week | Processing tasks asynchronously through a queue |
+| System Design | 1 week | Designing systems and understanding application architecture |
+| AI Integration | 1 week | Adding AI-powered features to applications |
+
+**Practice alongside this phase**
+- Deploy three earlier projects and keep their links available.
+- Write a Dockerfile for a backend and run it locally.
+- Set up GitHub Actions to run tests on every push.
+- Add caching to one slow endpoint and measure the difference.
+- Draw one system design diagram on paper every week.
+
+**Projects**
+| Project | What I'll Build |
+|---|---|
+| Capstone: Full-Stack Product | Authentication, database, file upload, test-mode payments, an AI feature, Docker, CI/CD and a live URL |
+| AI Assistant Feature | Add an AI chat or summariser to an existing project using an AI API |
+
+**Beyond coding**
+- Record a two-minute demo of the capstone and share it on LinkedIn.
+- Write a README with an architecture diagram, tech stack and setup instructions.
+- Ask a senior developer to review my code and resume.
+- Begin internship applications towards the end of this phase, when the required skills and projects are ready.
+
+<details>
+<summary><b>Phase 4 advice</b></summary>
+
+- Deploy early. A working live link is more useful than a perfect project sitting only on a laptop.
+- First deploy an application normally, then learn to containerise it with Docker.
+- Learn system design through practical examples and diagrams.
+- Add AI as a useful feature — such as chat, summaries or smart search — rather than making every project an AI project.
+
+</details>
+
+<br>
+
+### Phase 5 — Launch: Portfolio, Interviews & Internship
+
+<badge color="discovery">Phase 5</badge> **Goal:** Turn the skills and projects I've built into internship or job opportunities.
+
+| Topic | Planned Time | What I'll Work On |
+|---|:---:|---|
+| Portfolio v2 | 1 week | Showcase three strong projects with live links and case studies |
+| Resume & LinkedIn | ½ week | One-page, project-focused resume and an updated LinkedIn profile |
+| Interview Prep | 1½ weeks | JavaScript, React, SQL, REST and basic system design |
+| Apply & Network | 1 week | Consistent applications, tracking and networking |
+
+**Practice alongside this phase**
+- Complete two mock interviews or record myself answering questions.
+- Explain each project in two minutes: problem, solution and biggest challenge.
+- Solve two DSA problems a day.
+- Apply to five internships a week and track applications.
+
+**Projects and outcomes**
+| Deliverable | What It Should Include |
+|---|---|
+| Portfolio v2 with Case Studies | Three best projects, live links, screenshots, tech stack and lessons learned |
+| Open-Source Contribution | At least one accepted pull request to a real project |
+
+**Beyond coding**
+- Ask for referrals from people I've built genuine connections with.
+- Continue joining hackathons and sharing project updates.
+- Keep LinkedIn active with capstone progress and weekly learning posts.
+- Choose one topic from the roadmap and develop deeper expertise.
+
+<details>
+<summary><b>Phase 5 advice</b></summary>
+
+- Start applying before feeling completely ready.
+- Treat rejections as feedback and improve based on what you learn.
+- Keep building and contributing while applying.
+- Depth in one area can help distinguish me from other candidates.
+
+</details>
+
+<br>
+
+## ⏱️ Flexible Timeline
+
+The roadmap's timeline changes based on the time available each day. The original roadmap offers three pace options:
+
+| Pace | Daily Time | Best Suited For |
+|---|:---:|---|
+| Fast | 4–5 hours/day | Holidays or dedicated learning time |
+| Steady | 2–3 hours/day | Learning alongside college |
+| Relaxed | 1–2 hours/day | Busy semesters and limited free time |
+
+The topic durations listed in each phase are the **base estimates for the Steady pace**. They are planning estimates, not deadlines. Practice, debugging and project work may take longer.
+
+<br>
+
+## 📏 Golden Rules
+
+1. **Live it, don't just finish it.** The goal is to code, build and create things I can show.
+2. **Build while learning.** After every topic, make something small. Reading alone is not enough.
+3. **Order matters.** HTML and CSS first, JavaScript properly, then TypeScript and React.
+4. **Consistency beats intensity.** Two focused hours each day are better than one long session once a week.
+5. **Ship early.** Deploy projects and share the links instead of waiting for perfection.
+6. **Be visible.** GitHub, LinkedIn, hackathons and networking are part of career development.
 
 <br>
 
 ## 📈 Learning Progress
 
-This section will be updated as I complete each stage.
+I'll update this table as I work through the roadmap. A planned topic is not marked complete until I have studied it, practised it and can use it.
 
-| Stage | Topic | Status |
+| Phase | Focus | Status |
 |:---:|---|:---:|
-| 00 | Web Fundamentals | ⬜ Planned |
-| 01 | HTML5 | ⬜ Planned |
-| 02 | CSS3 | ⬜ Planned |
-| 03 | JavaScript Fundamentals | ⬜ Planned |
-| 04 | Modern JavaScript | ⬜ Planned |
-| 05 | TypeScript | ⬜ Planned |
-| 06 | React | ⬜ Planned |
-| 07 | Frontend Projects | ⬜ Planned |
-| 08 | Node.js & Express.js | ⬜ Planned |
-| 09 | MongoDB | ⬜ Planned |
-| 10 | Authentication & Security | ⬜ Planned |
-| 11 | Full-stack Projects | ⬜ Planned |
-| 12 | Testing & Deployment | ⬜ Planned |
+| 1 | Foundations & Frontend | ⬜ Planned |
+| 2 | Backend & Databases | ⬜ Planned |
+| 3 | Essential Industry Skills | ⬜ Planned |
+| 4 | Deployment & Scaling | ⬜ Planned |
+| 5 | Portfolio, Interviews & Internship | ⬜ Planned |
 
 <br>
 
@@ -352,14 +395,16 @@ This section will be updated as I complete each stage.
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 
 <br>
 
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-<img src="https://img.shields.io/badge/Chrome_DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome DevTools" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 
 </div>
 
@@ -367,29 +412,29 @@ This section will be updated as I complete each stage.
 
 ## 📖 Learning Resources
 
-| Resource | What I'll Use It For |
+| Resource | Purpose |
 |---|---|
-| [MDN Web Docs](https://developer.mozilla.org/) | HTML, CSS, JavaScript and Web APIs |
-| [The Odin Project](https://www.theodinproject.com/) | Structured full-stack learning and projects |
-| [freeCodeCamp](https://www.freecodecamp.org/) | Guided practice and exercises |
-| [JavaScript.info](https://javascript.info/) | Detailed JavaScript explanations |
-| [React Documentation](https://react.dev/) | Learning React from its official docs |
-| [TypeScript Documentation](https://www.typescriptlang.org/docs/) | TypeScript concepts and reference |
-| [Node.js Documentation](https://nodejs.org/en/learn) | Node.js fundamentals |
-| [Express Documentation](https://expressjs.com/) | Backend development with Express |
-| [MongoDB Documentation](https://www.mongodb.com/docs/) | MongoDB and database concepts |
-| [Git Documentation](https://git-scm.com/doc) | Version control and Git workflows |
+| [MDN Web Docs](https://developer.mozilla.org/) | HTML, CSS, JavaScript and web platform references |
+| [The Odin Project](https://www.theodinproject.com/) | Structured full-stack curriculum and projects |
+| [freeCodeCamp](https://www.freecodecamp.org/) | Guided learning and hands-on exercises |
+| [JavaScript.info](https://javascript.info/) | JavaScript fundamentals and deeper concepts |
+| [React Documentation](https://react.dev/) | Official React learning material |
+| [TypeScript Documentation](https://www.typescriptlang.org/docs/) | TypeScript reference and handbook |
+| [Node.js Documentation](https://nodejs.org/en/learn) | Node.js learning resources |
+| [Express Documentation](https://expressjs.com/) | Express framework documentation |
+| [MongoDB Documentation](https://www.mongodb.com/docs/) | MongoDB concepts and reference |
+| [Git Documentation](https://git-scm.com/doc) | Git commands and version control |
 
 <br>
 
 ## 🎯 Why This Repository Exists
 
-- 📝 To maintain a clear record of my learning journey.
-- 🧪 To keep notes, code examples and experiments organised.
-- 💻 To practise by building useful, real-world applications.
-- 🧠 To understand the complete flow from frontend to backend and database.
-- 📈 To track progress honestly, one topic and one commit at a time.
-- 💼 To build a practical portfolio for freelance work, internships and future opportunities.
+- 📝 To document a real learning journey, including mistakes and improvements.
+- 🧪 To keep notes, practice code and experiments organised.
+- 💻 To build useful projects instead of only watching tutorials.
+- 🧩 To understand how frontend, backend, APIs and databases work together.
+- 🚀 To learn how to test, deploy and maintain applications.
+- 💼 To build a portfolio for freelance work, internships and future opportunities.
 
 <br>
 
@@ -404,6 +449,6 @@ This section will be updated as I complete each stage.
 
 ### ⭐ If this repository helps or inspires you, consider giving it a star!
 
-<i>This is a work in progress. The roadmap, notes, code and projects will keep evolving as I learn and build.</i>
+<i>This repository will keep evolving as I learn, practise, build projects, and move through each phase of the roadmap.</i>
 
 </div>
