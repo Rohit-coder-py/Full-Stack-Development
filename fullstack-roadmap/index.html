@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Full-Stack Developer Roadmap</title>
+  <meta name="description" content="An interactive roadmap to becoming a Full-Stack Web Developer, in four phases." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">&lt;roadmap /&gt;</p>
+    <h1>Full-Stack <span class="grad">Web Developer</span></h1>
+    <p class="lead">Four phases, from first line of HTML to shipping and scaling real products. Hover any skill for a quick definition and tick it off as you learn.</p>
+
+    <div class="overall" aria-live="polite">
+      <div class="overall-top">
+        <span>Overall progress</span>
+        <strong id="overallText">0 / 0 (0%)</strong>
+      </div>
+      <div class="bar"><div class="fill" id="overallFill"></div></div>
+      <button id="resetBtn" class="ghost-btn" type="button">Reset progress</button>
+    </div>
+  </header>
+
+  <nav class="phase-nav" id="phaseNav" aria-label="Jump to phase"></nav>
+
+  <main class="timeline" id="timeline"></main>
+
+  <footer class="footer">
+    <p class="note">Goal: don't just finish this roadmap. Live it. Code it, build things, make a GitHub and LinkedIn presence, and join hackathons.</p>
+    <p>Progress is saved in your browser. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
