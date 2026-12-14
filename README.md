@@ -106,22 +106,6 @@ These are the planned projects from the roadmap. I'll add their source code, doc
 
 </div>
 
-## 📁 Repository Structure
-
-The repository is organised around the roadmap phases. The structure will expand as I add implementations and projects.
-
-```text
-Full-Stack-Development/
-├── 01_Foundations-and-Frontend/
-├── 02_Backend-and-Databases/
-├── 03_Essential-Industry-Skills/
-├── 04_Deployment-and-Scaling/
-├── 05_Portfolio-Interviews-and-Internship/
-├── Projects/
-├── Resources/
-└── README.md
-```
-
 ## 📈 Current Focus
 
 **Learning in progress.** This repository will be updated as I complete topics and build projects.
@@ -136,17 +120,6 @@ Full-Stack-Development/
 
 > Progress will reflect practical work and completed projects—not just watching tutorials or reading documentation.
 
-## ⏳ Roadmap Schedule
-
-The roadmap uses a flexible schedule rather than fixed deadlines.
-
-| Pace | Daily learning time |
-|---|---:|
-| Fast | 4–5 hours |
-| Steady | 2–3 hours |
-| Relaxed | 1–2 hours |
-
-The topic durations in the detailed roadmap are estimates for the steady pace and may change depending on practice and project work.
 
 ## 🎯 What I'm Working Toward
 
@@ -168,7 +141,7 @@ If you're a developer, learner, or recruiter, feel free to connect or explore my
 
 <div align="center">
 
-**Thanks for visiting!**
+**Thanks for visiting**
 
 *Built step by step — learn, build, improve, and ship.*
 
