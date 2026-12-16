@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML Course: Basics to Advanced</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <h2>&lt;HTML course/&gt;</h2>
+  <progress id="bar" value="0"></progress>
+  <p id="count"></p>
+  <div id="menu"></div>
+</nav>
+<main>
+  <h1 id="title"></h1>
+  <section id="theory"></section>
+  <h3>Practical: edit the code and watch the result</h3>
+  <div class="lab">
+    <textarea id="code" spellcheck="false" aria-label="Code editor"></textarea>
+    <iframe id="out" title="Result" sandbox="allow-scripts allow-forms"></iframe>
+  </div>
+  <p class="task"><b>Your task:</b> <span id="task"></span></p>
+  <div class="buttons">
+    <button id="prev">Previous</button>
+    <button id="reset">Reset code</button>
+    <button id="done">Mark complete</button>
+    <button id="next">Next</button>
+  </div>
+</main>
+<script src="lessons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
